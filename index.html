@@ -13,7 +13,7 @@
   <meta name="author" content="" />
   <link rel="shortcut icon" href="images/favicon.png" type="">
 
-  <title>MS homely Burger </title>
+  <title>MS Family Fast Food Restaurant </title>
 
   <!-- bootstrap core css -->
   <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
@@ -46,7 +46,7 @@
         <nav class="navbar navbar-expand-lg custom_nav-container ">
           <a class="navbar-brand" href="index.html">
             <span>
-              MS family food Burger
+              MS family food fast Restaurant
             </span>
           </a>
 
@@ -154,7 +154,7 @@
                 <div class="col-md-7 col-lg-6 ">
                   <div class="detail-box">
                     <h1>
-                      Fast Food Restaurant
+                      Taste the town's Fast Food Restaurant
                     </h1>
                     <p>
                       Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam
@@ -177,7 +177,7 @@
                 <div class="col-md-7 col-lg-6 ">
                   <div class="detail-box">
                     <h1>
-                      Fast Food Restaurant
+                      Taste the town's Fast Food Restaurant
                     </h1>
                     <p>
                       Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam
@@ -200,7 +200,7 @@
                 <div class="col-md-7 col-lg-6 ">
                   <div class="detail-box">
                     <h1>
-                      Fast Food Restaurant
+                      Taste the town's Fast Food Restaurant
                     </h1>
                     <p>
                       Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam
@@ -402,8 +402,24 @@
         <li data-filter=".pizza">Pizza</li>
         <li data-filter=".pasta">Pasta</li>
         <li data-filter=".fries">Fries</li>
-      </ul>
+        <li data-filter=".sandwich">Sandwich</li>
+        <li data-filter=".salad">Salad</li>
+        <li data-filter=".sushi">Sushi</li>
+        <li data-filter=".donut">Donut</li>
+        <li data-filter=".cake">Cake</li>
+        <li data-filter=".ice-cream">Ice Cream</li>
+        <li data-filter=".coffee">Coffee</li>
+        <li data-filter=".tea">Tea</li>
+        <li data-filter=".juice">Juice</li>
+        <li data-filter=".water">Water</li>
+        <li data-filter=".wine">Wine</li>
+        <li data-filter=".beer">Beer</li>
+        <li data-filter=".soft-drink">Soft Drink</li>
+        <li data-filter=".juice">Juice</li>
+        <li data-filter=".water">Water</li>
 
+
+      </ul>
       <div class="filters-content">
         <div class="row grid">
           <div class="col-sm-6 col-lg-4 all pizza">
@@ -1184,40 +1200,44 @@
       <div class="row">
         <div class="col-md-6">
           <div class="form_container">
-            <form action="">
+            <form action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="6bd3a2ca-bfdd-4e5c-9ec5-269e488517db">
               <div>
-                <input type="text" class="form-control" placeholder="Your Name" />
+                <input type="text" name="name" class="form-control" placeholder="Your Name" required />
               </div>
               <div>
-                <input type="text" class="form-control" placeholder="Phone Number" />
+                <input type="text" name="phone" class="form-control" placeholder="Phone Number" />
               </div>
               <div>
-                <input type="email" class="form-control" placeholder="Your Email" />
+                <input type="email" name="email" class="form-control" placeholder="Your Email" required />
               </div>
               <div>
-                <select class="form-control nice-select wide">
+                <select name="persons" class="form-control nice-select wide">
                   <option value="" disabled selected>
                     How many persons?
                   </option>
-                  <option value="">
+                  <option value="2">
                     2
                   </option>
-                  <option value="">
+                  <option value="3">
                     3
                   </option>
-                  <option value="">
+                  <option value="4">
                     4
                   </option>
-                  <option value="">
+                  <option value="5">
                     5
                   </option>
                 </select>
               </div>
               <div>
-                <input type="date" class="form-control">
+                <input type="date" name="date" class="form-control">
+              </div>
+              <div>
+                <textarea name="message" class="form-control" placeholder="Message" rows="3" required></textarea>
               </div>
               <div class="btn_box">
-                <button>
+                <button type="submit">
                   Book Now
                 </button>
               </div>
